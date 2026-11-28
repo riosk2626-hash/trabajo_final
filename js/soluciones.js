@@ -1,5 +1,3 @@
-
-// CATÁLOGO DE SOLUCIONES
 var soluciones = [
     { nombre: "Gestión de inventarios",
       descripcion: "Control de materias primas, herramientas y repuestos en tiempo real." },
