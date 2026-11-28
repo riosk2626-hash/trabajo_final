@@ -30,5 +30,4 @@ for (var i = 0; i < soluciones.length; i++) {
         '<h3>' + soluciones[i].nombre + '</h3>' +
         '<p>' + soluciones[i].descripcion + '</p>' +
         '</div>';
-
 }
